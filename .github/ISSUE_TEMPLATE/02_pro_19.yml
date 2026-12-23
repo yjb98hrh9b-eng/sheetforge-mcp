@@ -1,0 +1,18 @@
+name: "Claim $19 SheetForge Pro Pack"
+description: "Claim SF-PRO-19 ($19 USDT TRC20) — KPI, P&L, Variance & Inventory zero-macro Excel templates."
+title: "[CLAIM][SF-PRO-19] "
+labels: ["order", "pro"]
+body:
+  - type: input
+    id: txid
+    attributes:
+      label: Official USDT (TRC20) TxID (19.00 USDT)
+      description: "Address: TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4 | Contract: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+      placeholder: "64-hex transaction hash"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Optional Notes (currency symbol / columns)
+      placeholder: "e.g., EUR formatting, monthly tabs."

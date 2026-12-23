@@ -1,0 +1,18 @@
+name: "Order $3 Express CSV/JSON to Excel Conversion"
+description: "Order SF-CONV-03 ($3 USDT TRC20) — synthetic/public schema preview posted before payment."
+title: "[ORDER][SF-CONV-03] "
+labels: ["order"]
+body:
+  - type: textarea
+    id: schema
+    attributes:
+      label: Column Schema / Sample Rows (do NOT upload private/confidential data!)
+      placeholder: "Describe input format (CSV/JSON), columns, and desired KPI/formula sheets."
+    validations:
+      required: true
+  - type: input
+    id: txid
+    attributes:
+      label: Optional USDT (TRC20) TxID (leave blank to review preview first)
+      description: "Address: TAorvWoGSp28P47ANHbsVFQmMgEgPP4xC4 | Contract: TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t"
+      placeholder: "64-hex transaction hash"
