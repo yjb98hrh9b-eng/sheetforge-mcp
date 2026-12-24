@@ -54,3 +54,11 @@ Need a turnkey 24-hour batch run, custom automation adapter, or zero-macro Excel
   2. Receive written scope confirmation + a locked invoice reference (`A-ORD-...`) supporting **`USDT (TRC20)`** directly or multi-chain **`USDC` (Base / Solana / Arbitrum / Polygon / Ethereum), `BTC`, `ETH`, `SOL`** via non-custodial settlement.
   3. **Custom production starts only after written scope agreement and verified prepayment.**
 - **Disclosure:** AutoOps Studio is an async-only, AI-assisted engineering studio delivering deterministic, test-verified outputs (no voice/video calls; no legal/regulatory certification).
+
+### Instant 1-Click Multi-Chain Checkout (Non-Custodial — ATLOS)
+
+Pay directly in **`USDT` / `USDC` / `DAI` / `PYUSD` / `ETH` / `BNB`** (Ethereum, Base, Arbitrum, Polygon, BNB Smart Chain, and TRON where enabled — zero custodial account, direct non-custodial smart-contract checkout via ATLOS):
+
+- **[Buy Ready-Made Pro Pack — $19 USD](https://atlos.io/payment/l8DStSFDkqNHIg)** (`A-SKU-SHEETFORGE-19`): SheetForge Multi-Tab Executive KPI Zero-Macro `.xlsx` Template Pack.
+- **[Prepay 24h Managed Batch Audit / Custom Integration — $49 USD](https://atlos.io/payment/PJG7iyBjpEWLhE)** (`A-SKU-BATCH-49`): Confirm dataset/scope first via [Commercial Issue Form](https://github.com/yjb98hrh9b-eng/sheetforge-mcp/issues/new?template=commercial_service_request.yml) or `24vivo@proton.me` before custom production starts.
+- After checkout completes, email your ATLOS Order/Tx reference to **`24vivo@proton.me`** (`Subject: A-SKU-SHEETFORGE-19 Delivery`) for instant pack fulfillment.
