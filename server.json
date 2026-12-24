@@ -1,0 +1,32 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.yjb98hrh9b-eng/sheetforge-mcp",
+  "title": "SheetForge XLSX & HTML MCP",
+  "description": "Zero-dependency MCP converting CSV/JSON into styled zero-macro formula XLSX reports.",
+  "version": "1.0.0",
+  "websiteUrl": "https://yjb98hrh9b-eng.github.io/sheetforge-mcp/",
+  "repository": {
+    "url": "https://github.com/yjb98hrh9b-eng/sheetforge-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/yjb98hrh9b-eng/sheetforge-mcp/main/assets/logo-400x400.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/yjb98hrh9b-eng/sheetforge-mcp/releases/download/v1.0.0/sheetforge-mcp.mcpb",
+      "fileSha256": "b53438e0707cbb9988f658dd19fb28b4c71c62605ac2f4a4e2f36b96ddeb9001",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
